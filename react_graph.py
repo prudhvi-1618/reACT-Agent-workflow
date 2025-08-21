@@ -30,5 +30,7 @@ app = flow.compile()
 # print(app.get_graph().draw_mermaid())
 
 result = app.invoke({
-    "input":"How many days ago chandrayann two launched?"
+    "input":"when was Chandrayaan-2 is launched and how many days ago was that from this instant?"
 })
+
+print(result)
